@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687329177509",
+    "project_id": "appandroid-a1b48",
+    "storage_bucket": "appandroid-a1b48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687329177509:android:a10191ad1fa59e4793424c",
+        "android_client_info": {
+          "package_name": "br.unisanta.loginfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHanN1g4eISxsaqhvzTbPYIIcsP26JnHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
